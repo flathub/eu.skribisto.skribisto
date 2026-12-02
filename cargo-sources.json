@@ -7568,326 +7568,326 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo/teksilo-0.30.0.crate",
-        "sha256": "1e06d3abf5ba6cfdf47f2e6c29ebf9f251efdd29e380f9cac849877bb38a0e84",
-        "dest": "cargo/vendor/teksilo-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo/teksilo-0.30.2.crate",
+        "sha256": "6004179ddc9659acee99e09f60ad6c18395fa12e515e040c8336486bc087430f",
+        "dest": "cargo/vendor/teksilo-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"1e06d3abf5ba6cfdf47f2e6c29ebf9f251efdd29e380f9cac849877bb38a0e84\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-0.30.0",
+        "contents": "{\"package\": \"6004179ddc9659acee99e09f60ad6c18395fa12e515e040c8336486bc087430f\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-app/teksilo-app-0.30.0.crate",
-        "sha256": "ab9f3d8a62b344f2f9e2a48f49d34ada55577577d332c3cf1e84ba03ee63f3fa",
-        "dest": "cargo/vendor/teksilo-app-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-app/teksilo-app-0.30.2.crate",
+        "sha256": "9d5ef02190a8086d305bbf15db5e6f13484036052369ca1eaaf2cf90ac76a856",
+        "dest": "cargo/vendor/teksilo-app-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"ab9f3d8a62b344f2f9e2a48f49d34ada55577577d332c3cf1e84ba03ee63f3fa\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-app-0.30.0",
+        "contents": "{\"package\": \"9d5ef02190a8086d305bbf15db5e6f13484036052369ca1eaaf2cf90ac76a856\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-app-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-async/teksilo-async-0.30.0.crate",
-        "sha256": "361d7e67802d02cd11415ce6e2e07e02ee6f4df833973d74ed5de4d8b4273db7",
-        "dest": "cargo/vendor/teksilo-async-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-async/teksilo-async-0.30.2.crate",
+        "sha256": "77b46240ef9db979d8d9259cbb2c6ff0aded200dc10ccad64775dff7034e7815",
+        "dest": "cargo/vendor/teksilo-async-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"361d7e67802d02cd11415ce6e2e07e02ee6f4df833973d74ed5de4d8b4273db7\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-async-0.30.0",
+        "contents": "{\"package\": \"77b46240ef9db979d8d9259cbb2c6ff0aded200dc10ccad64775dff7034e7815\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-async-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-async-std/teksilo-async-std-0.30.0.crate",
-        "sha256": "2b065b7d85ecac85d7c71a6726ebdc0ec59381ae698ea2978934e8b176c80162",
-        "dest": "cargo/vendor/teksilo-async-std-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-async-std/teksilo-async-std-0.30.2.crate",
+        "sha256": "083c99b9c286861c2fcf5277d9d32189a259681a960c042812c5a201f0207e2b",
+        "dest": "cargo/vendor/teksilo-async-std-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"2b065b7d85ecac85d7c71a6726ebdc0ec59381ae698ea2978934e8b176c80162\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-async-std-0.30.0",
+        "contents": "{\"package\": \"083c99b9c286861c2fcf5277d9d32189a259681a960c042812c5a201f0207e2b\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-async-std-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-automation/teksilo-automation-0.30.0.crate",
-        "sha256": "93ef2c44df0142ef910071d22c836fccb2176ee4bdd30befe9e45135d96497a8",
-        "dest": "cargo/vendor/teksilo-automation-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-automation/teksilo-automation-0.30.2.crate",
+        "sha256": "d62bccae233a457ac24ddacd225816363373ec0931b0594a65cef2115796dae9",
+        "dest": "cargo/vendor/teksilo-automation-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"93ef2c44df0142ef910071d22c836fccb2176ee4bdd30befe9e45135d96497a8\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-automation-0.30.0",
+        "contents": "{\"package\": \"d62bccae233a457ac24ddacd225816363373ec0931b0594a65cef2115796dae9\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-automation-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-canvas/teksilo-canvas-0.30.0.crate",
-        "sha256": "7e845d1659d97158f57b76ccd9cd95c13af1794d1c09c9ff5f4305ffeefec775",
-        "dest": "cargo/vendor/teksilo-canvas-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-canvas/teksilo-canvas-0.30.2.crate",
+        "sha256": "cac9a75b53bd2fd9e791ed6cac5b9d5491addb99e3518c410df2dc9be9e78117",
+        "dest": "cargo/vendor/teksilo-canvas-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"7e845d1659d97158f57b76ccd9cd95c13af1794d1c09c9ff5f4305ffeefec775\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-canvas-0.30.0",
+        "contents": "{\"package\": \"cac9a75b53bd2fd9e791ed6cac5b9d5491addb99e3518c410df2dc9be9e78117\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-canvas-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-charts/teksilo-charts-0.30.0.crate",
-        "sha256": "dc2af16aaea7c4b338ab759046676e899a86589dd40e6ae17664cd86685ca949",
-        "dest": "cargo/vendor/teksilo-charts-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-charts/teksilo-charts-0.30.2.crate",
+        "sha256": "3e9401d54f3274e37c26ecbe747eaac1cae585710c1b405085d2dc35cb8caad8",
+        "dest": "cargo/vendor/teksilo-charts-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"dc2af16aaea7c4b338ab759046676e899a86589dd40e6ae17664cd86685ca949\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-charts-0.30.0",
+        "contents": "{\"package\": \"3e9401d54f3274e37c26ecbe747eaac1cae585710c1b405085d2dc35cb8caad8\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-charts-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-core/teksilo-core-0.30.0.crate",
-        "sha256": "17acc66cf34203d766ad9367f560665121afc55b607af7403e717c8cbfb53af9",
-        "dest": "cargo/vendor/teksilo-core-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-core/teksilo-core-0.30.2.crate",
+        "sha256": "748297a1720712b63f687727d3d46aeea8fe3862733d72987c5d4ea54a3835db",
+        "dest": "cargo/vendor/teksilo-core-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"17acc66cf34203d766ad9367f560665121afc55b607af7403e717c8cbfb53af9\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-core-0.30.0",
+        "contents": "{\"package\": \"748297a1720712b63f687727d3d46aeea8fe3862733d72987c5d4ea54a3835db\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-core-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-data/teksilo-data-0.30.0.crate",
-        "sha256": "78989fc43167b6df2c1e125f7bf1b91719488bf5b30799508092c654e500952c",
-        "dest": "cargo/vendor/teksilo-data-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-data/teksilo-data-0.30.2.crate",
+        "sha256": "aef04f5cb80da988f33ed6a7504f5c42b8ce7e4f7def20aa5f2097a1f65ea352",
+        "dest": "cargo/vendor/teksilo-data-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"78989fc43167b6df2c1e125f7bf1b91719488bf5b30799508092c654e500952c\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-data-0.30.0",
+        "contents": "{\"package\": \"aef04f5cb80da988f33ed6a7504f5c42b8ce7e4f7def20aa5f2097a1f65ea352\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-data-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-i18n/teksilo-i18n-0.30.0.crate",
-        "sha256": "2a30aea66e38bd4fbeaad227872b160ec185db4d69b76088570bf1774d878d08",
-        "dest": "cargo/vendor/teksilo-i18n-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-i18n/teksilo-i18n-0.30.2.crate",
+        "sha256": "5f9028a6da3bdb6b49ab4cb6c02cd1a62b7e47c2e1be6afd562d80559f718993",
+        "dest": "cargo/vendor/teksilo-i18n-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"2a30aea66e38bd4fbeaad227872b160ec185db4d69b76088570bf1774d878d08\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-i18n-0.30.0",
+        "contents": "{\"package\": \"5f9028a6da3bdb6b49ab4cb6c02cd1a62b7e47c2e1be6afd562d80559f718993\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-i18n-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-i18n-macros/teksilo-i18n-macros-0.30.0.crate",
-        "sha256": "006e3b01c5b722430b9b202ea10e07a44a9948ddda045c781a9350c235f1dda5",
-        "dest": "cargo/vendor/teksilo-i18n-macros-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-i18n-macros/teksilo-i18n-macros-0.30.2.crate",
+        "sha256": "6d4cb2204dee51b318a0a8ccc1fae1fbc78dfd9493493e12174fb166f5fe7823",
+        "dest": "cargo/vendor/teksilo-i18n-macros-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"006e3b01c5b722430b9b202ea10e07a44a9948ddda045c781a9350c235f1dda5\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-i18n-macros-0.30.0",
+        "contents": "{\"package\": \"6d4cb2204dee51b318a0a8ccc1fae1fbc78dfd9493493e12174fb166f5fe7823\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-i18n-macros-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-inspector/teksilo-inspector-0.30.0.crate",
-        "sha256": "55eb3e2ddd08cc885b2abbdb3d6e2f4e538cd31f834c93c07992a66f0c21b2eb",
-        "dest": "cargo/vendor/teksilo-inspector-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-inspector/teksilo-inspector-0.30.2.crate",
+        "sha256": "e1724544e7fce7051fbbff9ed272214587bda300d84ef470066a90c55b9869f3",
+        "dest": "cargo/vendor/teksilo-inspector-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"55eb3e2ddd08cc885b2abbdb3d6e2f4e538cd31f834c93c07992a66f0c21b2eb\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-inspector-0.30.0",
+        "contents": "{\"package\": \"e1724544e7fce7051fbbff9ed272214587bda300d84ef470066a90c55b9869f3\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-inspector-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-kde-scheme/teksilo-kde-scheme-0.30.0.crate",
-        "sha256": "1cf07a86e3bf32d88ef4b152c2fd97b1bb9b5514b20e1e787423f4b2ac7f4f02",
-        "dest": "cargo/vendor/teksilo-kde-scheme-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-kde-scheme/teksilo-kde-scheme-0.30.2.crate",
+        "sha256": "6a15f3d18adf600cbf3e0a473de4fa0b443e7ca5dc321daa237787a68ba33434",
+        "dest": "cargo/vendor/teksilo-kde-scheme-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"1cf07a86e3bf32d88ef4b152c2fd97b1bb9b5514b20e1e787423f4b2ac7f4f02\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-kde-scheme-0.30.0",
+        "contents": "{\"package\": \"6a15f3d18adf600cbf3e0a473de4fa0b443e7ca5dc321daa237787a68ba33434\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-kde-scheme-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-macros/teksilo-macros-0.30.0.crate",
-        "sha256": "bea50d1fe42b0bf600c60b9a1dff82242cbf1a6717259b0d9a5ae766a16aab74",
-        "dest": "cargo/vendor/teksilo-macros-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-macros/teksilo-macros-0.30.2.crate",
+        "sha256": "0edbe85e190e052143d4e2e7b7421ffd39c932e98de56266b33385d39b33b33b",
+        "dest": "cargo/vendor/teksilo-macros-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"bea50d1fe42b0bf600c60b9a1dff82242cbf1a6717259b0d9a5ae766a16aab74\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-macros-0.30.0",
+        "contents": "{\"package\": \"0edbe85e190e052143d4e2e7b7421ffd39c932e98de56266b33385d39b33b33b\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-macros-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-parse/teksilo-parse-0.30.0.crate",
-        "sha256": "3db801e273c7ebf16371968bce8a8dd7768ef76b2778b1bb95b8f969266003e5",
-        "dest": "cargo/vendor/teksilo-parse-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-parse/teksilo-parse-0.30.2.crate",
+        "sha256": "531a67a8c17fc9134589b923360d2cbca87772f7d689fa4f7c936df5b57d8e3a",
+        "dest": "cargo/vendor/teksilo-parse-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"3db801e273c7ebf16371968bce8a8dd7768ef76b2778b1bb95b8f969266003e5\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-parse-0.30.0",
+        "contents": "{\"package\": \"531a67a8c17fc9134589b923360d2cbca87772f7d689fa4f7c936df5b57d8e3a\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-parse-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-platform/teksilo-platform-0.30.0.crate",
-        "sha256": "aa2000ae9c41fb95150c468c5aa3e7d5e6fa653f33dd3da32ec2af88b357d1ac",
-        "dest": "cargo/vendor/teksilo-platform-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-platform/teksilo-platform-0.30.2.crate",
+        "sha256": "52ac73da98f3f9c25eb87e152da9160c268e98a318b327f624671d36871eede9",
+        "dest": "cargo/vendor/teksilo-platform-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"aa2000ae9c41fb95150c468c5aa3e7d5e6fa653f33dd3da32ec2af88b357d1ac\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-platform-0.30.0",
+        "contents": "{\"package\": \"52ac73da98f3f9c25eb87e152da9160c268e98a318b327f624671d36871eede9\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-platform-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-render/teksilo-render-0.30.0.crate",
-        "sha256": "4cadf255425b84453e117529a699ed18822d20142ff949c5008d3b19b1a34fd8",
-        "dest": "cargo/vendor/teksilo-render-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-render/teksilo-render-0.30.2.crate",
+        "sha256": "b2d0a15a5ee95c314c72464dab6f59b13680397c83a74c7ed614ee7d89dfa490",
+        "dest": "cargo/vendor/teksilo-render-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4cadf255425b84453e117529a699ed18822d20142ff949c5008d3b19b1a34fd8\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-render-0.30.0",
+        "contents": "{\"package\": \"b2d0a15a5ee95c314c72464dab6f59b13680397c83a74c7ed614ee7d89dfa490\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-render-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-resources/teksilo-resources-0.30.0.crate",
-        "sha256": "2f2bd3c18a7725169e9af6e274cc6632398dd2dc6233acb9bab6218b418df849",
-        "dest": "cargo/vendor/teksilo-resources-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-resources/teksilo-resources-0.30.2.crate",
+        "sha256": "051f37a3f52b9b6bc12ac152218b8d1ab083be00f1ce801c3c51b77e2e0418df",
+        "dest": "cargo/vendor/teksilo-resources-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"2f2bd3c18a7725169e9af6e274cc6632398dd2dc6233acb9bab6218b418df849\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-resources-0.30.0",
+        "contents": "{\"package\": \"051f37a3f52b9b6bc12ac152218b8d1ab083be00f1ce801c3c51b77e2e0418df\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-resources-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-settings/teksilo-settings-0.30.0.crate",
-        "sha256": "b8047a0a26d7eec247e1f7284cea27fc927aa1257e1869f3708c58105d4aca2d",
-        "dest": "cargo/vendor/teksilo-settings-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-settings/teksilo-settings-0.30.2.crate",
+        "sha256": "85961241f6f49dbe10efd3cbe960858db129ca0be8290b65b3932249efac555d",
+        "dest": "cargo/vendor/teksilo-settings-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"b8047a0a26d7eec247e1f7284cea27fc927aa1257e1869f3708c58105d4aca2d\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-settings-0.30.0",
+        "contents": "{\"package\": \"85961241f6f49dbe10efd3cbe960858db129ca0be8290b65b3932249efac555d\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-settings-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-text/teksilo-text-0.30.0.crate",
-        "sha256": "83334f07cebfd0cc0741803a9b4f4099dcf007c8ff52f1dcb55fdac9000b11cb",
-        "dest": "cargo/vendor/teksilo-text-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-text/teksilo-text-0.30.2.crate",
+        "sha256": "3b5a4792d8d4ba6e549d3a983fdcc06f149470bc53fcbf7b12aabc89dcb9ee10",
+        "dest": "cargo/vendor/teksilo-text-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"83334f07cebfd0cc0741803a9b4f4099dcf007c8ff52f1dcb55fdac9000b11cb\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-text-0.30.0",
+        "contents": "{\"package\": \"3b5a4792d8d4ba6e549d3a983fdcc06f149470bc53fcbf7b12aabc89dcb9ee10\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-text-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-theme-fluent/teksilo-theme-fluent-0.30.0.crate",
-        "sha256": "49725163b9890681423323b4686a57e11a084e01b34d4823bdac0cda15769f69",
-        "dest": "cargo/vendor/teksilo-theme-fluent-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-theme-fluent/teksilo-theme-fluent-0.30.2.crate",
+        "sha256": "a944197a8a616e0f63b1fc28f4c433355be023549edddff7813c56b62a32b0c2",
+        "dest": "cargo/vendor/teksilo-theme-fluent-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"49725163b9890681423323b4686a57e11a084e01b34d4823bdac0cda15769f69\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-theme-fluent-0.30.0",
+        "contents": "{\"package\": \"a944197a8a616e0f63b1fc28f4c433355be023549edddff7813c56b62a32b0c2\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-theme-fluent-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-theme-macos/teksilo-theme-macos-0.30.0.crate",
-        "sha256": "c9a6da2f2c06162bca7afa1da5caaa6e8c32f41df53da14efa82bf5789fc7725",
-        "dest": "cargo/vendor/teksilo-theme-macos-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-theme-macos/teksilo-theme-macos-0.30.2.crate",
+        "sha256": "0f895ccd4fca9df437a2c6180d118439e01020babb3461eb82433eef095597af",
+        "dest": "cargo/vendor/teksilo-theme-macos-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"c9a6da2f2c06162bca7afa1da5caaa6e8c32f41df53da14efa82bf5789fc7725\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-theme-macos-0.30.0",
+        "contents": "{\"package\": \"0f895ccd4fca9df437a2c6180d118439e01020babb3461eb82433eef095597af\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-theme-macos-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-theme-material3/teksilo-theme-material3-0.30.0.crate",
-        "sha256": "481cc376e341424098cbf81a14aad85fa5becaf0419547e2542550f28b3bdbbd",
-        "dest": "cargo/vendor/teksilo-theme-material3-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-theme-material3/teksilo-theme-material3-0.30.2.crate",
+        "sha256": "2e0dbdaac2b26263a33e71d86bd75b5108a87a6d1c78afe83259ffe881ee5c9a",
+        "dest": "cargo/vendor/teksilo-theme-material3-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"481cc376e341424098cbf81a14aad85fa5becaf0419547e2542550f28b3bdbbd\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-theme-material3-0.30.0",
+        "contents": "{\"package\": \"2e0dbdaac2b26263a33e71d86bd75b5108a87a6d1c78afe83259ffe881ee5c9a\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-theme-material3-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-tokens/teksilo-tokens-0.30.0.crate",
-        "sha256": "98a0e2ac1bad5bb55be74d8b1c1c47eb7399c0379579840ab30018557c5581fa",
-        "dest": "cargo/vendor/teksilo-tokens-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-tokens/teksilo-tokens-0.30.2.crate",
+        "sha256": "f5df696addd4b5d78e651bf9e644f20e7d96d619bd1e57388dafcb3a49252485",
+        "dest": "cargo/vendor/teksilo-tokens-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"98a0e2ac1bad5bb55be74d8b1c1c47eb7399c0379579840ab30018557c5581fa\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-tokens-0.30.0",
+        "contents": "{\"package\": \"f5df696addd4b5d78e651bf9e644f20e7d96d619bd1e57388dafcb3a49252485\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-tokens-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/teksilo-widgets/teksilo-widgets-0.30.0.crate",
-        "sha256": "bc3bff92eb8720e0a6e3bd23f20c34ae277813ed7276848dc15ab9afbddb00cd",
-        "dest": "cargo/vendor/teksilo-widgets-0.30.0"
+        "url": "https://static.crates.io/crates/teksilo-widgets/teksilo-widgets-0.30.2.crate",
+        "sha256": "d4efdffb345de7ddab45bb76c7564f275cdb5b56b845e9b4e3b947df2aa49d95",
+        "dest": "cargo/vendor/teksilo-widgets-0.30.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"bc3bff92eb8720e0a6e3bd23f20c34ae277813ed7276848dc15ab9afbddb00cd\", \"files\": {}}",
-        "dest": "cargo/vendor/teksilo-widgets-0.30.0",
+        "contents": "{\"package\": \"d4efdffb345de7ddab45bb76c7564f275cdb5b56b845e9b4e3b947df2aa49d95\", \"files\": {}}",
+        "dest": "cargo/vendor/teksilo-widgets-0.30.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
