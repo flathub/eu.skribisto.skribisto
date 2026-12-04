@@ -100,8 +100,8 @@ modules:
       #   git rev-list -n1 v3.0.0
       - type: git
         url: https://github.com/jacquetc/skribisto.git
-        tag: v3.6.0
-        commit: "a229e17fa41734db1463a415b8aecb20b5316dbc"
+        tag: v3.6.1
+        commit: "854a3d3b3a44ef25e48e633c49b137995a6b5a06"
         x-checker-data:
           type: git
           # Anchored with $ on purpose. The old pattern had no anchor, so a
